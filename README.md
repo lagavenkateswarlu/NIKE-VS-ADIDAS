@@ -103,3 +103,4 @@ Predicted Class: **Nike**
 - Learned how to use TensorFlow and Keras for image classification.
 
 ## Author
+LAGA VENKATESWARLU
